@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node modules & build outputs
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# Local databases & logs
+backend/evidence.db
+evidence.db
+*.log
+.system_generated/
+.tempmediaStorage/
+browser/
+
+# OS specific files
+.DS_Store
+Thumbs.db
